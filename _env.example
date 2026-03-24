@@ -1,0 +1,12 @@
+# ── Обязательно ──
+TG_BOT_TOKEN=123456789:AAF...        # от @BotFather → /newbot
+TG_CHANNEL_ID=@polkaai_wb            # канал ПОЛКИ
+TG_ADMIN_ID=123456789                # твой ID → @userinfobot
+CLAUDE_API_KEY=sk-ant-api03-...
+
+# ── Для финансов и мониторинга ──
+SUPABASE_URL=https://nvzaolfbmgtbmxzlmlqt.supabase.co
+SUPABASE_ANON_KEY=eyJ...
+
+# ── Для health-check ──
+BACKEND_URL=https://polka-backend-production.up.railway.app
